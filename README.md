@@ -4,6 +4,8 @@ Founder at [Neuramorphic](https://neuramorphic.ai). I work on two things: **Neur
 
 San Francisco · Santiago de Chile
 
+[neuramorphic.ai](https://neuramorphic.ai) · [onkilby.com](https://onkilby.com) · [Kilby docs](https://onkilby.com/docs) · [NeuraTensor on PyPI](https://pypi.org/project/neuratensor/)
+
 ## What I'm building
 
 **[Kilby](https://onkilby.com)** is a cloud platform for AI apps, agents and models. It runs on AWS (EKS): a Go control plane, Terraform, managed Postgres and an AI gateway with NVIDIA Nemotron models.
