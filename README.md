@@ -24,6 +24,13 @@ Running GPU pods inside user namespaces on EKS turned up a few bugs. I reported 
 | | [#380](https://github.com/cncf-tags/container-device-interface/pull/380): skip idmap for device nodes | ![](https://img.shields.io/github/pulls/detail/state/cncf-tags/container-device-interface/380?label=pull%20request) |
 | [awslabs/amazon-eks-ami](https://github.com/awslabs/amazon-eks-ami) | [#2907](https://github.com/awslabs/amazon-eks-ami/issues/2907): GPU pods with user namespaces break on the AL2023 NVIDIA AMI | ![](https://img.shields.io/github/issues/detail/state/awslabs/amazon-eks-ami/2907?label=issue) |
 
+## Repositories
+
+- [Neuramorphic/neuratensor](https://github.com/Neuramorphic/neuratensor): the NeuraTensor SDK.
+- [Neuramorphic/kilby-nemotron-demo](https://github.com/Neuramorphic/kilby-nemotron-demo): an assistant for Kilby's documentation, running on Kilby with NVIDIA Nemotron.
+- [Neuramorphic/kilby-example-node](https://github.com/Neuramorphic/kilby-example-node): a small Node.js service to try a deploy on Kilby.
+- [container-device-interface](https://github.com/peterfulle/container-device-interface) and [k8s-device-plugin](https://github.com/peterfulle/k8s-device-plugin): my forks, with the branches behind the pull requests above.
+
 ## Programs
 
 Neuramorphic takes part in NVIDIA Inception, AWS Activate and Google for Startups.
