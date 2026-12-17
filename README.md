@@ -14,12 +14,14 @@ San Francisco · Santiago de Chile
 
 ## Upstream work
 
-Running GPU pods inside user namespaces on EKS turned up a few bugs. I reported what I could reproduce and sent fixes where I had one.
+Running GPU pods inside user namespaces on EKS turned up a few bugs, and serving an out-of-tree model with TensorRT-LLM turned up one more. I reported what I could reproduce and sent fixes where I had one. The documentation fix in NVIDIA/k8s-device-plugin is merged.
 
 | Project | What | Status |
 | --- | --- | --- |
 | [NVIDIA/k8s-device-plugin](https://github.com/NVIDIA/k8s-device-plugin) | [#2193](https://github.com/NVIDIA/k8s-device-plugin/issues/2193): `volume-mounts` fails with `hostUsers: false` | ![](https://img.shields.io/github/issues/detail/state/NVIDIA/k8s-device-plugin/2193?label=issue) |
 | | [#2203](https://github.com/NVIDIA/k8s-device-plugin/pull/2203): document the limitation | ![](https://img.shields.io/github/pulls/detail/state/NVIDIA/k8s-device-plugin/2203?label=pull%20request) |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [#24103](https://github.com/NVIDIA/TensorRT-LLM/issues/24103): `trtllm-serve --custom_module_dirs` fails in the worker when the model has its own `model_type` | ![](https://img.shields.io/github/issues/detail/state/NVIDIA/TensorRT-LLM/24103?label=issue) |
+| | [#24104](https://github.com/NVIDIA/TensorRT-LLM/pull/24104): import the external model provider before reading its config | ![](https://img.shields.io/github/pulls/detail/state/NVIDIA/TensorRT-LLM/24104?label=pull%20request) |
 | [cncf-tags/container-device-interface](https://github.com/cncf-tags/container-device-interface) | [#379](https://github.com/cncf-tags/container-device-interface/issues/379): idmap requested on bind mounts of device nodes | ![](https://img.shields.io/github/issues/detail/state/cncf-tags/container-device-interface/379?label=issue) |
 | | [#380](https://github.com/cncf-tags/container-device-interface/pull/380): skip idmap for device nodes | ![](https://img.shields.io/github/pulls/detail/state/cncf-tags/container-device-interface/380?label=pull%20request) |
 | [awslabs/amazon-eks-ami](https://github.com/awslabs/amazon-eks-ami) | [#2907](https://github.com/awslabs/amazon-eks-ami/issues/2907): GPU pods with user namespaces break on the AL2023 NVIDIA AMI | ![](https://img.shields.io/github/issues/detail/state/awslabs/amazon-eks-ami/2907?label=issue) |
@@ -29,7 +31,7 @@ Running GPU pods inside user namespaces on EKS turned up a few bugs. I reported 
 - [Neuramorphic/neuratensor](https://github.com/Neuramorphic/neuratensor): the NeuraTensor SDK.
 - [Neuramorphic/kilby-nemotron-demo](https://github.com/Neuramorphic/kilby-nemotron-demo): an assistant for Kilby's documentation, running on Kilby with NVIDIA Nemotron.
 - [Neuramorphic/kilby-example-node](https://github.com/Neuramorphic/kilby-example-node): a small Node.js service to try a deploy on Kilby.
-- [container-device-interface](https://github.com/peterfulle/container-device-interface) and [k8s-device-plugin](https://github.com/peterfulle/k8s-device-plugin): my forks, with the branches behind the pull requests above.
+- [container-device-interface](https://github.com/peterfulle/container-device-interface), [k8s-device-plugin](https://github.com/peterfulle/k8s-device-plugin) and [TensorRT-LLM](https://github.com/peterfulle/TensorRT-LLM): my forks, with the branches behind the pull requests above.
 
 ## Programs
 
