@@ -10,6 +10,22 @@
   <a href="https://pypi.org/project/neuratensor/"><img alt="NeuraTensor on PyPI" src="https://img.shields.io/pypi/v/neuratensor?style=for-the-badge&label=pip%20install%20neuratensor&labelColor=000000&color=B1E225"></a>
 </p>
 
+## New: NeuraTron X
+
+<a href="https://github.com/Neuramorphic/neuratron-x">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neuratron-x-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neuratron-x-light.svg">
+  <img alt="NeuraTron X: linear-attention language models with integer shift-and-add gates. 23 forget-gate values, applied with one shift or one shift and one subtraction." src="./assets/neuratron-x-dark.svg" width="100%">
+</picture>
+</a>
+
+Language models whose gates are integer shifts and adds. Trained this way from the first step, a 131M-parameter model stays within 0.3% validation perplexity of its floating-point twin on every seed. The paper, the code, every run log and the preregistrations are open, under Apache 2.0.
+
+[![GitHub stars](https://img.shields.io/github/stars/Neuramorphic/neuratron-x?style=for-the-badge&logo=github&label=Star%20on%20GitHub&labelColor=000000&color=B1E225)](https://github.com/Neuramorphic/neuratron-x)
+
+**[Code and results](https://github.com/Neuramorphic/neuratron-x)** · [Paper (PDF)](https://github.com/Neuramorphic/neuratron-x/blob/main/paper/neuratron-x.pdf)
+
 ## What I'm building
 
 <table>
